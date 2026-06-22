@@ -1,0 +1,11 @@
+sad
+exhausted
+2
+6
+None
+None
+Pain pays the income of each precious thing., sad, 1
+A crust eaten in peace is better than a banquet partaken in anxiety., sad, 1
+Tears are the silent language of grief., sad, 1
+Yawn is my body's way of saying ten more minutes., exhausted, 2
+Almost everything will work again if you unplug it for a few minutes, including you., exhausted, 2
